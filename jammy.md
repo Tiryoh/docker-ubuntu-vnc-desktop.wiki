@@ -8,6 +8,11 @@ Build Log
 ## [`jammy`](https://github.com/Tiryoh/docker-ubuntu-vnc-desktop/blob/jammy/Dockerfile.amd64)
 
 <!-- add jammy msg after this line -->
+* `1e87a7124d91`
+    * uploaded on 2023-01-23T04:19+09:00
+        * https://github.com/Tiryoh/docker-ubuntu-vnc-desktop/actions/runs/3980997095/jobs/6824438155
+    * snapshot
+        * [`jammy-20230122T1831`](https://hub.docker.com/r/tiryoh/ubuntu-desktop-lxde-vnc/tags?page=1&name=jammy-20230122T1831)
 * `4b0433c5e53b`
     * uploaded on 2022-11-03T19:20+09:00
         * https://github.com/Tiryoh/docker-ubuntu-vnc-desktop/actions/runs/3384486473/jobs/5621499204
